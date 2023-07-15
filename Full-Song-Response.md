@@ -27,7 +27,8 @@ Response:
             "thumbnail": "https://i.ytimg.com/vi/hKjoURaktGw/sddefault.jpg",
             "artist": "Rocket Recordings",
             "duration": "170",
-            "viewCount": "79589",
+            "initViews": 79589,
+            "finalViews": 83465,
             "genre": "https://en.wikipedia.org/wiki/Rock_music"
         }
     }
