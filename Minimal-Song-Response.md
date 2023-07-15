@@ -1,0 +1,52 @@
+Endpoint: `/song/minimal/[mattfm_id]`
+
+Response:
+
+```json
+[
+    {
+        "mattfm": {
+            "date": "2023-07-15T11:30:05.000Z",
+            "mattfm_id": "d07965a494da65ad39176afdbc578b62"
+        },
+        "reddit": {
+            "title": "All I Do - Stevie Wonder cover",
+            "permalink": "/r/musicaljenga/comments/14zxcrj/all_i_do_stevie_wonder_cover/",
+        },
+        "youtube": {
+            "yt_id": "hKjoURaktGw",
+            "channelId": "UC1Vlra7XzStBBVkcBXkAo4g",
+            "title": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs – Mr Medicine (Official Video)",
+            "description": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs – Mr Medicine (Official Video)\n\nTaken from the album 'Land Of Sleeper' (Launch293) released 17 February 2023\n\nOrder LP and CD, buy merch and up-and-coming gig tickets here: \nhttps://pigsx7.ffm.to/landofsleeper\n\nVideo credits:\nWilm Danby: Concept, Producer, Director, Cameras, Post Production, Editing\nJodie Lowe: Make Up\nSara Evelyn: Costume making and production assistant\nThanks to Julian Ive and The Cluny\n\nArtist: Pigs Pigs Pigs Pigs Pigs Pigs Pigs\nTrack: Mr Medicine\nPublished: 1 November 2022\nCat No: Launch294\nCopyright: Rocket Recordings 2022\n\n---",
+            "thumbnail": "https://i.ytimg.com/vi/hKjoURaktGw/sddefault.jpg",
+            "artist": "Rocket Recordings",
+            "duration": "170",
+            "initViews": "79589",
+            "genre": "https://en.wikipedia.org/wiki/Rock_music"
+        }
+    }
+]
+```
+
+* `mattfm`
+    * | Variable | Datatype | Description |
+      | -------- | -------- | ----------- |
+      | `date` | `date` | The date that the song was initially added to the Matt.FM playlist |
+      | `mattfm_id` | `string` | The unique playlist ID for the song, it is a MD5 hash made by generating a hash of the string `[youtube][yt_id]+[reddit][permalink]` |
+* `reddit`
+    * | Variable | Datatype | Description |
+      | -------- | -------- | ----------- |
+      | `title` | `string` | The title of the reddit post |
+      | `permalink` | `string` | A permanent link to the original post |
+* `youtube`
+    * | Variable | Datatype | Description |
+      | -------- | -------- | ----------- |
+      | `yt_id` | `string` | The unique ID for the youtube video |
+      | `channelId` | `string` | The ID to link to the channel directly |
+      | `title` | `string` | The full title of the video |
+      | `description` | `string` | The full raw description for the video |
+      | `thumbnail` | `string` | The URL source for the standard resolution thumbnail |
+      | `artist` | `string` | The human-readable channel name |
+      | `duration` | `int` | The length of the video in full seconds |
+      | `initViews` | `int` | The number of views the video had when it was added to the playlist |
+      | `genre` | `string` | The URL for the Wikipedia page of the song genre |
