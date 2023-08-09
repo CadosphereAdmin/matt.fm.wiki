@@ -6,8 +6,8 @@ The following table is for all the genres currently in Matt.FM, it may not be 10
 
 | Genre | Color | Color Explination (provided by ChatGPT) |
 |---|---|---|
-| Art | ![#E6CCFF](https://placehold.co/15x15/f03c15/f03c15.png) #E6CCFF | Represents creativity, elegance, and sophistication often associated with classical and refined music. |
-| Avant-Garde | ![#A3FFD9](https://placehold.co/15x15/f03c15/f03c15.png) #A3FFD9 | Evokes a sense of innovation, experimentation, and unconventional thinking. |
+| Art | ![#E6CCFF](https://placehold.co/15x15/e6ccff/e6ccff.png) #E6CCFF | Represents creativity, elegance, and sophistication often associated with classical and refined music. |
+| Avant-Garde | ![#A3FFD9](https://placehold.co/15x15/a3ffd9/a3ffd9.png) #A3FFD9 | Evokes a sense of innovation, experimentation, and unconventional thinking. |
 |   |   |   |
 |   |   |   |
 |   |   |   |
