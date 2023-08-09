@@ -6,32 +6,22 @@ The following table is for all the genres currently in Matt.FM, it may not be 10
 
 | Genre | Color | Color Explination (provided by ChatGPT) |
 |---|---|---|
-| Art | ![#E6CCFF](https://placehold.co/10x10/e6ccff/e6ccff.png) #E6CCFF | Represents creativity, elegance, and sophistication often associated with classical and refined music. |
-| Avant-Garde | ![#A3FFD9](https://placehold.co/10x10/a3ffd9/a3ffd9.png) #A3FFD9 | Evokes a sense of innovation, experimentation, and unconventional thinking. |
-| Experimental |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-
-![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `#f03c15`
-    Experimental music: Light Yellow (#FFFFB3) - Reflects curiosity, novelty, and the openness to explore new sounds and concepts.
-    Blues: Sky Blue (#C2E2FF) - Resembles the calming and reflective nature often found in blues music.
-    Country music: Light Pink (#FFD1D1) - Elicits a warm and nostalgic feel, akin to the sentimental and storytelling aspects of country music.
-    Easy listening: Peach (#FFD8B1) - Offers a gentle and pleasant vibe, suitable for easy-listening melodies.
-    Electronic music: Robin's Egg Blue (#A3E4E4) - Conjures an electronic, futuristic atmosphere, reminiscent of technology and modernity.
-    Folk music: Mint (#C9F1A9) - Brings forth an earthy, organic, and natural connection associated with folk tunes.
-    Contemporary folk music: Coral (#FFC6B3) - Combines a modern touch with traditional elements, symbolizing contemporary folk music's fusion.
-    Hip hop music: Light Gray (#E0E0E0) - Provides a neutral backdrop that contrasts the genre's vibrant and dynamic culture.
-    Jazz: Lavender (#D6B3FF) - Exudes the sophisticated, smooth, and often improvisational qualities of jazz music.
-    Pop: Baby Pink (#FFCCCC) - Radiates a youthful, fun, and catchy essence, synonymous with popular music.
-    Rhythm and blues: Periwinkle Blue (#E0E0FF) - Represents the emotional depth and soulful tones found in R&B music.
-    Indie rock: Aqua (#B2E8D8) - Captures the indie genre's independent spirit, creativity, and sometimes dreamy soundscapes.
-    Rock music: Light Gray (#E6E6E6) - Presents a balanced and neutral backdrop for the diverse world of rock music.
-    Metal music: Light Silver (#B3B3B3) - Symbolizes the metallic, heavy sound while maintaining a lighter, aesthetic touch.
-    Punk rock: Salmon (#FF9999) - Expresses the energetic, rebellious, and sometimes abrasive nature of punk rock.
-    Religious music: Cream (#FFFFE0) - Conveys purity, spirituality, and reverence often associated with religious musical expressions.
-    Children's music: Light Yellow (#FFFF99) - Portrays a cheerful, playful, and childlike atmosphere fitting for kids' music.
+| Art | ![#E6CCFF](https://placehold.co/10x10/e6ccff/e6ccff.png)#E6CCFF | Represents creativity, elegance, and sophistication often associated with classical and refined music. |
+| Avant-Garde | ![#A3FFD9](https://placehold.co/10x10/a3ffd9/a3ffd9.png)#A3FFD9 | Evokes a sense of innovation, experimentation, and unconventional thinking. |
+| Experimental | ![#FFFFB3](https://placehold.co/10x10/ffffb3/ffffb3.png)#FFFFB3 | Reflects curiosity, novelty, and the openness to explore new sounds and concepts. |
+| Blues | ![#A3FFD9](https://placehold.co/10x10/a3ffd9/a3ffd9.png)#A3FFD9 | Resembles the calming and reflective nature often found in blues music. |
+| Country | ![#FFD1D1](https://placehold.co/10x10/ffd1d1/ffd1d1.png)#FFD1D1 | Elicits a warm and nostalgic feel, akin to the sentimental and storytelling aspects of country music. |
+| Easy Listening | ![#FFD8B1](https://placehold.co/10x10/ffd8b1/ffd8b1.png)#FFD8B1 | Offers a gentle and pleasant vibe, suitable for easy-listening melodies. |
+| Electronic | ![#A3E4E4](https://placehold.co/10x10/a3e4e4/a3e4e4.png)#A3E4E4 | Conjures an electronic, futuristic atmosphere, reminiscent of technology and modernity. |
+| Folk Music | ![#C9F1A9](https://placehold.co/10x10/c9f1a9/c9f1a9.png)#C9F1A9 | Brings forth an earthy, organic, and natural connection associated with folk tunes. |
+| Contemporary | ![#FFC6B3](https://placehold.co/10x10/ffc6b3/ffc6b3.png)#FFC6B3 | Combines a modern touch with traditional elements, symbolizing contemporary folk music's fusion. |
+| Hip Hop | ![#E0E0E0](https://placehold.co/10x10/e0e0e0/e0e0e0.png)#E0E0E0| Provides a neutral backdrop that contrasts the genre's vibrant and dynamic culture. |
+| Jazz | ![#D6B3FF](https://placehold.co/10x10/d6b3ff/d6b3ff.png)#D6B3FF | Exudes the sophisticated, smooth, and often improvisational qualities of jazz music. |
+| Pop | ![#FFCCCC](https://placehold.co/10x10/ffcccc/ffcccc.png)#FFCCCC | Radiates a youthful, fun, and catchy essence, synonymous with popular music. |
+| Rhythm and Blues | ![#E0E0FF](https://placehold.co/10x10/e0e0ff/e0e0ff.png)#E0E0FF | Represents the emotional depth and soulful tones found in R&B music. |
+| Indie Rock | ![#B2E8D8](https://placehold.co/10x10/b2e8d8/b2e8d8.png)#B2E8D8 | Captures the indie genre's independent spirit, creativity, and sometimes dreamy soundscapes |
+| Rock | ![#E6E6E6](https://placehold.co/10x10/e6e6e6/e6e6e6.png)#E6E6E6 | Presents a balanced and neutral backdrop for the diverse world of rock music. |
+| Metal | ![#B3B3B3](https://placehold.co/10x10/b3b3b3/b3b3b3.png)#B3B3B3 | Symbolizes the metallic, heavy sound while maintaining a lighter, aesthetic touch. |
+| Punk Rock | ![#FF9999](https://placehold.co/10x10/e6e6e6/e6e6e6.png)#FF9999 | Expresses the energetic, rebellious, and sometimes abrasive nature of punk rock. |
+| Religious | ![#FFFFE0](https://placehold.co/10x10/ffffe0/ffffe0.png)#FFFFE0 | Conveys purity, spirituality, and reverence often associated with religious musical expressions. |
+| Children's | ![#FFFF99](https://placehold.co/10x10/ffff99/ffff99.png)#FFFF99 | Portrays a cheerful, playful, and childlike atmosphere fitting for kids' music. |
