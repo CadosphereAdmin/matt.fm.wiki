@@ -1,6 +1,6 @@
 The YouTube API returns genre information provided by the original uploaders. We store that information (mostly for fun, but it helps sort the music) and have devised a cunning plan to convey that information on the website! 
 
-This information is originally provided to Matt.FM in `Matt-FM/youtube.py/get_video_info()` and we get it from `["topicDetails"]["topicCategories"]` and we take the first link by default. These are links to Wikipedia, and while we can't confirm for sure, we use [this list](https://en.wikipedia.org/wiki/List_of_music_genres_and_styles) to see our enum. 
+This information is originally provided to Matt.FM in `Matt-FM/youtube.py/get_video_info()` and we get it from `["topicDetails"]["topicCategories"]` and we take the first link by default. These are links to Wikipedia, and while we can't confirm for sure, we use [this list](https://en.wikipedia.org/wiki/List_of_music_genres_and_styles) to seed our enum. 
 
 The following table is for all the genres currently in Matt.FM, it may not be 100% up to date but I will do my best:
 
