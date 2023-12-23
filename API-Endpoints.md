@@ -1,3 +1,8 @@
+## API Endpoint Status
+| Endpoint | Developed | Operating |
+| -------- | --------- | --------- |
+| `/song/full | <span style="color:red">no</span> | <span style="color:red">no</span>
+
 ## Full Song Response (POST)
 <u>**Description:**</u> This endpoints allows you to get all data that we have on one or more songs. This endpoint will take in a JSON formatted list of Matt.FM IDs and return a JSON formatted array containing all of the information for those songs. 
 
