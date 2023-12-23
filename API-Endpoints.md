@@ -3,9 +3,9 @@
 | -------- | --------- | --------- |
 | `/song/full` | no | no |
 | `/song/minimal` | no | no |
-| `/playlist/today | no | no |
-| `/playlist/counts | no | no |
-| `/playlist/search | no | no |
+| `/playlist/today` | no | no |
+| `/playlist/counts` | no | no |
+| `/playlist/search` | no | no |
 
 ## Full Song Response (POST)
 <u>**Description:**</u> This endpoints allows you to get all data that we have on one or more songs. This endpoint will take in a JSON formatted list of Matt.FM IDs and return a JSON formatted array containing all of the information for those songs. 
