@@ -6,7 +6,7 @@
 <u>**BODY:**</u>
 
 ```json
-['mfm_ID 1', 'mfm_ID2', ...]
+{['mfm_ID 1', 'mfm_ID2', ...]}
 ```
 
 <u>**Response:**</u>
