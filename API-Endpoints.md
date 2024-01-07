@@ -3,7 +3,7 @@
 | -------- | --------- | --------- |
 | `/song/full` | no | no |
 | `/song/minimal` | no | no |
-| `/playlist/today` | no | no |
+| `/playlist/today` | yes | no |
 | `/playlist/counts` | no | no |
 | `/playlist/search` | no | no |
 
