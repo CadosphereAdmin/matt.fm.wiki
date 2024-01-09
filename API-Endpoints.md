@@ -1,8 +1,8 @@
 ## API Endpoint Status
 | Endpoint | Developed | Operating |
 | -------- | --------- | --------- |
-| `/song/full` | no | no |
-| `/song/minimal` | no | no |
+| `/song/full` | yes | no |
+| `/song/minimal` | yes | no |
 | `/playlist/today` | yes | no |
 | `/playlist/counts` | no | no |
 | `/playlist/search` | no | no |
